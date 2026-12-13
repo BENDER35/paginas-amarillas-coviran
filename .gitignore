@@ -1,0 +1,13 @@
+sos_out/
+__pycache__/
+*.py[cod]
+*.class
+**/obj/
+**/bin/
+**/target/
+**/build/
+dist/
+node_modules/
+.venv/
+.pytest_cache/
+.DS_Store
