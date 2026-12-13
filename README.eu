@@ -1,0 +1,89 @@
+# Covirán Orrialde Horiak
+
+## Programa: paginas-amarillas-coviran
+
+### Linux/Java bezualdia
+Linux/Java barnean dagoen aurrebista `linux/` direktorioan. Java 10+ behar du.
+
+#### Bere eta exekutatzeko bidea
+```bash
+# Proiektuko rootan joan
+cd paginas_amarillas_coviran
+
+# Java-proiektua kompilatu
+javac --release 17 -encoding UTF-8 -d /tmp/opencode/coviran-java linux/src/es/coviran/paginasamarillas/CoviranApp.java
+
+# Eksekutatu
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp <komandoa> [aukerak]
+```
+
+#### Hasierako komandoak bilatzen ditu
+- `version` - Programaaren bertsioa shown du
+- `help` - Hona hemen shown du
+- `search <text>` o `buscar <texto>` - Dendak izenak, helbideak, telefonoak... bilatzen du
+- `contact` - Empresaaren harremanetarako datuak eta erreferentziazko pertsonak shown du
+- `people [text]` o `pertsonak [texto]` - Erreferentziazko pertsonaak bilatzen du
+- `show <id>` o `fitxa <id>` - ID-ren arabera denda informazioa shown du
+- `provinces` o `probintziak` - Dendak probintzia bakoitzeko listedu du
+- `stats` o `estatistikak` - Datu-multzoaren estadistikak shown du
+- `export` o `esportatu` - JSON edo CSV-formatuan data esleitzen du
+- `update` o `eguneratu` - coviran.es-etik datuak eguneratu du
+- `--lang es|en|eu|ast` - Interfazera hizkuntzaren idioma (español, euskera)
+
+#### Adibideak
+```bash
+# Madridan dagoen dendak bilatzen (3rik edota)
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp bilatu madrid --limit 3
+
+# Telefonako 958 bat bilatzen
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp bilatu 958 --json
+
+# Er referenciazko pertsonaak shown du
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp pertsonak Esteban
+
+# CSV-formatuan esleitu
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp esportatu --format csv --output tiendas.csv
+
+# Datuak eguneratu (ezkerraldiko, bakarrik deskargatua dagoenean ikusten du)
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp eguneratu --dry-run
+
+# Euskera hizkuntzarekin
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp --lang eu bilatu Granada
+```
+
+### Windows (.NET) bezualdia
+Windows/.NET barnean dagoen aurrebista `windows/` direktorioan. .NET 10 behar du.
+
+#### Bere eta exekutatzeko bidea
+```bash
+cd paginas_amarillas_coviran
+
+# Kompilatu
+dotnet build windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj -c Release
+
+# Exekutatu
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj <komandoa> [aukerak]
+```
+
+#### Adibideak
+```bash
+# Madridan dagoen dendak bilatzen
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj bilatu madrid --limit 5
+
+# Harremana
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj contacto
+
+# Esportatu
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj esportatu --format csv --output tiendas.csv
+```
+
+### Datuak
+Datuak automatikoki https://www.coviran.es/shops eta https://www.coviran.es/about-enetik deskargatzen ditugun.
+Ikusgabean sortutako `data/coviran.json` datu-multzoa:
+- 2287 dendak 53 probintzian
+- 28 loxistika plataforma
+- 105 er referentzia pertsonak
+- Harremanetarako datuak
+
+### Lisans
+Covirán web-ren datuak; inkartsu eraberria.

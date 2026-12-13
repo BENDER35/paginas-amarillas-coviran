@@ -1,0 +1,20 @@
+HTTP/2 200 
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), browsing-topics=()
+x-permitted-cross-domain-policies: none
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+content-security-policy-report-only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google.com https://www.gstatic.com https://maps.googleapis.com https://www.google-analytics.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self' data:; connect-src 'self' https:; frame-src 'self' https://www.google.com https://www.youtube.com https://www.youtube-nocookie.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; worker-src 'self' blob:
+set-cookie: NEXT_LOCALE=es; Path=/; SameSite=lax
+x-middleware-rewrite: /es/shops
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+link: </_next/static/media/AvertaPE_Bold-s.p.32chqo8wzkdoy.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/AvertaPE_Regular-s.p.180jo3y-9o05l.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/AvertaPE_Semibold-s.p.0qa33i25kje_f.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2"
+x-powered-by: Next.js
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Sun, 13 Dec 2026 10:04:07 GMT
+server: Google Frontend
+expires: Sun, 13 Dec 2026 10:04:07 GMT
+

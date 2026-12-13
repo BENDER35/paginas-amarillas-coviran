@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/bin/Release/net10.0/paginas-amarillas-coviran
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/bin/Release/net10.0/paginas-amarillas-coviran.deps.json
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/bin/Release/net10.0/paginas-amarillas-coviran.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/bin/Release/net10.0/paginas-amarillas-coviran.dll
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/bin/Release/net10.0/paginas-amarillas-coviran.pdb
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/PaginasAmarillasCoviran.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/PaginasAmarillasCoviran.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/PaginasAmarillasCoviran.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/PaginasAmarillasCoviran.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/paginas-amarillas-coviran.dll
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/refint/paginas-amarillas-coviran.dll
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/paginas-amarillas-coviran.pdb
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/PaginasAmarillasCoviran.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_coviran/windows/src/PaginasAmarillasCoviran/obj/Release/net10.0/ref/paginas-amarillas-coviran.dll

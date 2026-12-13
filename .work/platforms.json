@@ -1,0 +1,596 @@
+[
+ {
+  "location_id": "0000",
+  "name": "SIN DEFINIR",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": null,
+  "longitude": null,
+  "address": "",
+  "schedules": "",
+  "schedules_pt": "",
+  "contact": "",
+  "responsible_person": "",
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "10",
+  "name": "ANDUJAR",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "38.03171461",
+  "longitude": "-4.055757498",
+  "address": "<p>CR MADRID-CADIZ, KM. 323 23747 - ANDUJAR Jaén</p>",
+  "schedules": "$3e",
+  "schedules_pt": "$3f",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono 1 -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>953 51 40 10</strong></span></div>\r\n<!-- Fila Fax 1 -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"> </div>\r\n<!-- Fila Teléfono 2 -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"> </div>\r\n<!-- Fila Fax 2 -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"> </div>\r\n</div>",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsable 1 --></div>\r\n<p>Responsable Plataforma: <strong>Juan Pedro Ordóñez Cruz</strong><br>2º Responsable Plataforma: <strong>Manuel de la Rosa Ortega</strong><br>Responsable de Frutas y Verduras: <strong>Miguel Ángel Pérez Rosales</strong><br>Responsable de Carnes: <strong>Miguel Ángel Pérez Rosales</strong><br>Responsable de Panadería: <strong>Juan Antonio Flor Pérez<br></strong>Responsable Congelado: <strong>Miguel Ángel Pérez Rosales</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 2,
+    "title": "Registro sanitario Andújar frutas 27-11-08",
+    "document_code": "Gepr3VBxLTSk3Seh5yCcmiDaUQthmIrfe0Lkn5x5JgDaYfq8UW"
+   },
+   {
+    "id": 3,
+    "title": "Registro sanitario Andújar polivalente 27-09-12",
+    "document_code": "0i29Vq2UuK9pIzGPIR1355SKiTKwVTm3GShbEzh8rHxZtvVdU6"
+   }
+  ]
+ },
+ {
+  "location_id": "11",
+  "name": "MALAGA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "36.90374998",
+  "longitude": "-4.390284929",
+  "address": "<p>Calle Periana nº 1, Parque empresarial Casabermeja 29160 - CASABERMEJA Málaga</p>",
+  "schedules": "$40",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a viernes</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6:30 a 16:00</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfonos Principales -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfonos:</span> <span class=\"col-value text-left w-1/2\"> <strong>952 55 80 11</strong><br><strong>647 375 123</strong><br><strong>647 375 124</strong> </span></div>\r\n<!-- Fila Fax --><!-- Fila Teléfonos Perecederos -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono perecederos:</span> <span class=\"col-value text-left w-1/2\"> <strong>647 375 052</strong><br><strong>647 375 126</strong><br><strong>647 375 122</strong> </span></div>\r\n</div>",
+  "responsible_person": "$41",
+  "sanitary_registries": [
+   {
+    "id": 26,
+    "title": "Reg sanitario Casabermeja polivalente 14-12-11",
+    "document_code": "tSkJeXQoM4niiimTtNlNX9DyP2oWXcFHdX3YK0dlfGR3eG5wG3"
+   }
+  ]
+ },
+ {
+  "location_id": "12",
+  "name": "MOTRIL",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "36.72729455",
+  "longitude": "-3.539123849",
+  "address": "<p>PG ALBORAN CL MEDITERRENEO 2 18600 - MOTRIL Granada</p>",
+  "schedules": "$42",
+  "schedules_pt": "$43",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono Principal -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>958 60 55 12</strong></span></div>\r\n<!-- Fila Fax --><!-- Fila Teléfono Perecederos -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono perecederos:</span> <span class=\"col-value text-left w-1/2\"><strong>958 83 31 41</strong></span></div>\r\n<!-- Fila Fax Perecederos --><!-- Fila Teléfono Preparación Pedidos --></div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Arseio Robles Lizancos</strong><br>2º Responsable Plataforma: <strong>Serafín López Rodríguez</strong><br>Responsable de Frutas y Verduras: <strong>Salvador Martos Arias</strong><br>Responsable de Carnes: <strong>Salvador Martos Arias</strong><br>Responsable de Panadería: <strong>Salvador Martos Arias</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 13,
+    "title": "Registro sanitario Motril polivalente 22-01-18",
+    "document_code": "d3VTJWWJbcFjEjNAEv0570WZfMZUbQtjDzsVWxgDHdZbnUaZ8m"
+   }
+  ]
+ },
+ {
+  "location_id": "14",
+  "name": "JEREZ DE LA FRA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "36.71208693",
+  "longitude": "-6.126328483",
+  "address": "<p>PQ EMPRESARIAL CL TECNOLOGIA, PARC. A y 8 11407 - JEREZ DE LA FRONTERA Cádiz</p>",
+  "schedules": "$44",
+  "schedules_pt": "$45",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono 1 -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>956153038</strong></span></div>\r\n<div class=\"flex justify-between items-start py-1 row-registry\"> </div>\r\n<!-- Fila Teléfono 2 -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"> </div>\r\n</div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Alejandro Medina Rodríguez</strong><br>Responsable de Frutas y Verduras: <strong>Antonio Bartus</strong><br>Responsable de Carnes: <strong>Antonio Bartus</strong><br>Responsable de Panadería: <strong>Antonio Bartus<br></strong>Congelado:<strong> Antonio Bartus</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 10,
+    "title": "Registro sanitario Jerez polivalente 03-04-13",
+    "document_code": "FVF52TEsoCmXplX9SYRqE8C8vCfbCnemwVIyuhRJT0V2cwf4t8"
+   }
+  ]
+ },
+ {
+  "location_id": "15",
+  "name": "SAN SEBASTIAN",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "43.27146151",
+  "longitude": "-1.964017844",
+  "address": "<p>POLÍGONO ZUBIONDO, PARCELA A1-A2, Hernani (Guipuzcoa). </p>",
+  "schedules": "$46",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes</span> <span class=\"col-value text-left w-1/2\"><strong>06:00h a 10:00h</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Sábados</span> <span class=\"col-value text-left w-1/2\"><strong>07:00h a 10:00h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono Fruta y Verdura -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\">Teléfono:</div>\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><strong>943 552 550</strong></div>\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><strong>943 552 001</strong></div>\r\n</div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Edorta Auge</strong><br>2º Responsable Plataforma: <strong>Segundo Borrega</strong><br>Responsable de Frutas y Verduras: <strong>Segundo Borrega</strong><br>Responsable de Carnes: <strong>Segundo Borrega</strong><br>Responsable de Panadería: <strong>Segundo Borrega<br></strong>Responsable de Congelado: <strong>Segundo Borrega/Edorta Auge<br></strong></p>\r\n<p> </p>",
+  "sanitary_registries": [
+   {
+    "id": 24,
+    "title": "Registro Sanitario Hernani polivalente 08-03-19",
+    "document_code": "6F9lAQdy9LtmCJuhH8zxziRAA0AqtkWAGvJ50b89dlTIBCXaX4"
+   }
+  ]
+ },
+ {
+  "location_id": "16",
+  "name": "SANTANDER",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "43.44026714",
+  "longitude": "-3.866809213",
+  "address": "<p>Calle Joaquin Salas nº 6 39011 - SANTANDER Cantabria</p>",
+  "schedules": "$47",
+  "schedules_pt": "$48",
+  "contact": "$49",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsable Principal -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Diana Casar Campos</strong></span></div>\r\n<!-- Fila Segundo Responsable -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">2º Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Ascension Fuentes Sandoval</strong></span></div>\r\n<!-- Fila Responsable Perecederos -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Responsable Perecederos:</span> <span class=\"col-value text-left w-1/2\"><strong>Maria Isabel Cobo Manteca</strong></span></div>\r\n</div>",
+  "sanitary_registries": [
+   {
+    "id": 18,
+    "title": "Registro sanitario Santander polivalente 21 05 09",
+    "document_code": "uoXc4xfaCpLUn1KcnPVgWl8sKEbtLV2RZPV4nuJr5x7f9FvEfZ"
+   }
+  ]
+ },
+ {
+  "location_id": "17",
+  "name": "LORQUI (MURCIA)",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "38.10792065",
+  "longitude": "-1.229838431",
+  "address": "<p>PG SAN MARTIN MANZANA,13 CL. CASTILLO SAN JUAN S/N 30564 - LORQUI Murcia</p>",
+  "schedules": "$4a",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a viernes</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6h a 14h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "$4b",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Juan Ramón Serrano Yagües</strong><br>2º Responsable Plataforma: <strong>Francisco Javier Carpes Cano</strong><br>Responsable de Frutas y Verduras: <strong>Ángel García Catalán</strong><br>Responsable de Carnes: <strong>Ángel García Catalán</strong><br>Responsable de Pedidos Seco: <strong>Rebeca Mellado Sánchez<br></strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 11,
+    "title": "Registro sanitario Lorquí polivalente 11-03-04",
+    "document_code": "y9mOK6PHHOlUxLXP082eSnmdRbsMNIL4m4PRBABBXj46P3Ykgw"
+   }
+  ]
+ },
+ {
+  "location_id": "19",
+  "name": "PAMPLONA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "42.84478672",
+  "longitude": "-1.686404087",
+  "address": "<p>PG EL SOTO CL FUENTE VIEJA, 4 31195 - AIZOAIN Navarra</p>",
+  "schedules": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a viernes</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6:00 a 09:00</strong></span></div>\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Horario de Seco</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6:00h a 10:00h</strong></span></div>\r\n</div>\r\n</div>",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a viernes</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6:00 a 09:00</strong></span></div>\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Horario de Seco</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6:00h a 10:00h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>948-309146</strong></span></div>\r\n<!-- Fila Fax -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Fax:</span> <span class=\"col-value text-left w-1/2\"><strong>948-309147</strong></span></div>\r\n</div>",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsable -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Jose Mª Lorenzo Napal</strong></span></div>\r\n<!-- Fila 2º Responsable -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">2º Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Santiago Iriarte Arraras</strong></span></div>\r\n</div>",
+  "sanitary_registries": [
+   {
+    "id": 14,
+    "title": "Reg sanitario Pamplona frutas y verduras 14-12-06",
+    "document_code": "ZXIfU777Tp8p6GtDCDolYgUGpGqdxew43yfG1b17KCbBxurT5r"
+   },
+   {
+    "id": 15,
+    "title": "Registro sanitario Pamplona polivalente 14 12 06",
+    "document_code": "LhZubYwtXGTBR8SauODXWoG8AgazV4O04MczkGuyqQpYbHmoiv"
+   }
+  ]
+ },
+ {
+  "location_id": "2",
+  "name": "ATARFE",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "37.20873977",
+  "longitude": "-3.663797143",
+  "address": "<p>CR NACIONAL 432 BADAJOZ GRANADA KM 431 18230 - ATARFE Granada</p>",
+  "schedules": "$4c",
+  "schedules_pt": "$4d",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-0 row-registry\" style=\"text-align: left;\"><span class=\"col-title text-left w-1/2\">Teléfono: 958 80 83 00</span></div>\r\n<!-- Fila Fax -->\r\n<div class=\"flex justify-between items-start py-0 row-registry\"> </div>\r\n</div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Francisco Jesús Joyanes</strong><br>2º Responsable Plataforma: <strong>José Robles</strong><br>Responsable de Frutas y Verduras: <strong>Francisco José Toledo</strong><br>Responsable de Carnes: <strong>Miguel Ángel García</strong><br>Responsable de Panadería: <strong>Dori Ortuño</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 1,
+    "title": "Registro Sanitario Atarfe polivalente 20-09-22",
+    "document_code": "KmGgR3RW11tI4oFtdSJq1STzO1yYO1kRNhyrgW4cBthGq6VOdg"
+   }
+  ]
+ },
+ {
+  "location_id": "20",
+  "name": "VITORIA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "42.83404635",
+  "longitude": "-2.744796326",
+  "address": "<p>PG EL JUNDIZ CL MENDIGORRITXU 63 01015 - VITORIA Alava</p>",
+  "schedules": "$4e",
+  "schedules_pt": "$4f",
+  "contact": "$50",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsables -->\r\n<div class=\"flex flex-col py-0 row-registry\"> </div>\r\n</div>\r\n<p>Responsable Plataforma: <span class=\"col-value text-left w-1/2\"><strong>Jose Antonio Bezares</strong></span><br>2º Responsable Plataforma: <span class=\"col-value text-left w-1/2\"><strong>Antonio Antunez</strong></span><br>Responsable de Frutas y Verduras: <span class=\"col-title text-left w-1/2\"><strong>Blanca Caicedo</strong></span><br>Responsable de Carnes: <span class=\"col-title text-left w-1/2\"><strong>Blanca Caicedo</strong></span><br>Responsable de Seco: <strong>Rodrigo Da Silva<br></strong>Responsable de Congelado:<strong> Arkaitz Jubera<br></strong>Responsable de Refrigerado:<strong> Pilar Valero</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 22,
+    "title": "Registro sanitario Vitoria polivalente 29-01-14",
+    "document_code": "Mi47hS6HwZCdbJBlse29hYynCkXNvDUP3TzWm5gSGDjvJYvvoL"
+   }
+  ]
+ },
+ {
+  "location_id": "24",
+  "name": "MERIDA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "38.92745775",
+  "longitude": "-6.319396705",
+  "address": "<p>AV REINA SOFIA 72 (Junto al hotel Las Lomas) 06800 - MERIDA Badajoz</p>",
+  "schedules": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a viernes</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>8:00 a 14:00</strong></span></div>\r\n</div>\r\n</div>",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a viernes</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>8:00 a 14:00</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono Principal -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>924-388643</strong></span></div>\r\n<!-- Fila Fax -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Fax:</span> <span class=\"col-value text-left w-1/2\"><strong>924-388652</strong></span></div>\r\n<!-- Fila Teléfono Perecederos -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono perecederos:</span> <span class=\"col-value text-left w-1/2\"><strong>654547506</strong></span></div>\r\n</div>",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsable -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Manuel Mogio</strong></span></div>\r\n<!-- Fila 2º Responsable -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">2º Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Jorge Simón Moreno</strong></span></div>\r\n</div>",
+  "sanitary_registries": [
+   {
+    "id": 12,
+    "title": "Registro sanitario Mérida polivalente 02-04-19",
+    "document_code": "kyjycms8JoAPnyxtiOPZLCMTwbHLUqvcIzqvhuYAYGvPkr0jNt"
+   }
+  ]
+ },
+ {
+  "location_id": "25",
+  "name": "TOLEDO",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "39.873479",
+  "longitude": "-3.944048",
+  "address": "<p>CL TORVISCAL 12 45007 - TOLEDO Toledo</p>",
+  "schedules": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"> <strong>9:00 a 14:00</strong><br><strong>15:00 a 18:00</strong> </span></div>\r\n</div>\r\n<!-- Fila Horario Perecederos -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Perecederos:</span> <span class=\"col-value text-left w-1/2\"><strong>7:30 a 13:00</strong></span></div>\r\n</div>\r\n</div>",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"> <strong>9:00 a 14:00</strong><br><strong>15:00 a 18:00</strong> </span></div>\r\n</div>\r\n<!-- Fila Horario Perecederos -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Perecederos:</span> <span class=\"col-value text-left w-1/2\"><strong>7:30 a 13:00</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "$51",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsable -->\r\n<div class=\"flex flex-col py-0 row-registry\">\r\n<div class=\"flex justify-between items-start\"><span class=\"col-title text-left w-1/2\">Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Raúl Huete Zaballos</strong></span></div>\r\n</div>\r\n</div>",
+  "sanitary_registries": [
+   {
+    "id": 21,
+    "title": "Registro sanitario Toledo polivalente 28-11-11",
+    "document_code": "0Wvswy1JW1k01LJWaxhOz9sBwQ0eMdZy3gssby2TNZVtaRh9Qp"
+   }
+  ]
+ },
+ {
+  "location_id": "3",
+  "name": "BAZA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "37.50449077",
+  "longitude": "-2.771074521",
+  "address": "<p>CR BENAMAUREL, KM. 1,200  18800 - BAZA Granada</p>",
+  "schedules": "$52",
+  "schedules_pt": "$53",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>958 70 08 66</strong></span></div>\r\n</div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Manuel Martínez Polaino</strong><br>2º Responsable Plataforma: <strong>Manuel Molina Domene</strong><br>Responsable de Frutas y Verduras: <strong>Jose Carlos Valdivieso</strong><br>Responsable de Carnes: <strong>Ángeles Díaz</strong><br>Responsable de Panadería: <strong>Jose María Casado<br></strong>Congelado: <strong>Fernando Mesas</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 5,
+    "title": "Registro sanitario Baza polivalente 25-05-18",
+    "document_code": "d4rcyKq6jzQUu5RIm68k0RDFdBXpKXKUIAYsAmCRc9WCQ3OBs1"
+   }
+  ]
+ },
+ {
+  "location_id": "31",
+  "name": "SANTIAGO DE COMPOSTELA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "42.91564071238434",
+  "longitude": "-8.525819778",
+  "address": "<p>AVENIDA EDISON, 66, POLÍGONO DEL TAMBRE 15898 - SANTIAGO DE COMPOSTELA, A Coruña</p>",
+  "schedules": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"><strong>07:00 a 20:00</strong><br><br></span></div>\r\n</div>\r\n</div>",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"><strong>07:00 a 14:00</strong><br><strong>16:00 a 19:00</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfonos -->\r\n<div class=\"flex flex-col py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>981 100 370</strong></span></div>\r\n<div class=\"flex justify-between items-start py-1\"> </div>\r\n</div>\r\n</div>",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsable -->\r\n<div class=\"flex flex-col py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-1/2\">Responsable:</span> <span class=\"col-value text-left w-1/2\"><strong>Carmen Paz</strong></span></div>\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-1/2\">Responsable de Frutas y Verduras:</span> <span class=\"col-value text-left w-1/2\"><strong>Adrián Rodríguez</strong></span></div>\r\n</div>\r\n</div>",
+  "sanitary_registries": [
+   {
+    "id": 20,
+    "title": "Registro sanitario Santiago polivalente 04-06-26",
+    "document_code": "t9wpbKarbUrsAXy3334qYsFIQ5WDU9CajrIEAz5DQxuEnaM95v"
+   }
+  ]
+ },
+ {
+  "location_id": "32",
+  "name": "COSLADA (MADRID)",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "40.439848",
+  "longitude": "-3.547501",
+  "address": "<p>Centro Transportes Coslada (C.T.C.), calle Austria, nº 33, PAL 1, 28821 COSLADA (Madrid)</p>",
+  "schedules": "$54",
+  "schedules_pt": "$55",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>912795611</strong></span></div>\r\n</div>",
+  "responsible_person": "$56",
+  "sanitary_registries": [
+   {
+    "id": 6,
+    "title": "Registro sanitario Coslada polivalente 18-02-15",
+    "document_code": "pwU6lOHMsRQ2Mkv3MmkXsx63TtYSIEvVqrebbQ2O0kbConXiV5"
+   }
+  ]
+ },
+ {
+  "location_id": "34",
+  "name": "BARBERA (BARCELONA)",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "41.52708256",
+  "longitude": "2.140185783",
+  "address": "<p>CARRETERA B-140, KM 1.7, 08210 Barbera del Vallés</p>",
+  "schedules": "$57",
+  "schedules_pt": "<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a Viernes:</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>06:00h a 14:00h</strong></span></div>",
+  "contact": "<p><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>937 297 850</strong></span></p>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Thomas Haas</strong><br>2º Responsable Plataforma: <strong>Montse Urios</strong><br>Responsable de Frutas y Verduras: <strong>Montse Carretón</strong><br>Responsable de Carnes: <strong>Montse Carretón</strong><br>Responsable de Congelado: <strong>Blas Blasco</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 4,
+    "title": "Registro sanitario Barcelona polivalente 19-05-23",
+    "document_code": "oA2I5f4If6pjFvPyNs4cCEGc2P1FM4k3W2Xiq7fosg6J78jeEM"
+   }
+  ]
+ },
+ {
+  "location_id": "4",
+  "name": "EL EJIDO",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "36.78844",
+  "longitude": "-2.74904",
+  "address": "<p>PG LA REDONDA CL IV-ESQUINA CL IX 04700 - EL EJIDO Almería</p>",
+  "schedules": "$58",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Lunes a viernes</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6:00 a 13:45h</strong></span></div>\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Sábados</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>6:00h a 9:45h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>950 58 01 13</strong></span></div>\r\n<!-- Fila Fax --><!-- Fila Teléfono Perecederos --><!-- Fila Teléfono Preparación Pedidos -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono preparación pedidos:</span><span class=\"col-value text-left w-1/2\"><strong><br>661-594619</strong> / <strong>950-606419</strong> </span></div>\r\n</div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Francisco Oller Lozano</strong><br>2º Responsable Plataforma: <strong>Francisco Acien Vilegas<br></strong>Responsable de Frutas y Verduras: <strong>Sergio Agüero Sánchez</strong><br><br></p>",
+  "sanitary_registries": [
+   {
+    "id": 8,
+    "title": "Registro sanitario El Ejido polivalente 09-11-12",
+    "document_code": "X91cW0ElVllEYH5sySSKAoHPDEBy5YV9s4zXxra7N5txji7dDa"
+   }
+  ]
+ },
+ {
+  "location_id": "5",
+  "name": "JAEN",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "37.79639",
+  "longitude": "-3.79225",
+  "address": "<p>PG LOS OLIVARES CL CAZALILLA 40 23009 - JAEN Jaén</p>",
+  "schedules": "$59",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario Seco -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Seco</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"><strong>6:30 a 12:00</strong></span></div>\r\n</div>\r\n<!-- Fila Horario Perecederos -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Perecederos</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"><strong>6:30 a 12:00</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span></div>\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-value text-left w-1/2\"><strong>953 28 02 73</strong></span></div>\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-value text-left w-1/2\"><strong>671 07 26 41</strong></span></div>\r\n<!-- Fila Fax --></div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Juan Pedro Ordóñez</strong><br>2º Responsable Plataforma: <strong>Javier García Garrido</strong><br>Responsable de Frutas y Verduras: <strong>Manuel Lara</strong><br>Responsable de Carnes: <strong>Manuel Lara</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 9,
+    "title": "Registro sanitario Jaén polivalente 13-11-13",
+    "document_code": "jUMXT5Db3jbY1nj2xjZkmUnbFoBMiFL9FINDgxzqkr2DdGGftN"
+   }
+  ]
+ },
+ {
+  "location_id": "50",
+  "name": "VILA CONDE",
+  "zone": {
+   "id": 2,
+   "name": "Portugal"
+  },
+  "latitude": "41.305144",
+  "longitude": "-8.698763",
+  "address": "<p>Travessa da Gandara, nº 10<br>4485-612 Modivas<br>Vila do Conde Oporto Portugal</p>",
+  "schedules": "$5a",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"><strong>5:00h a 16:00h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>351 223248011</strong></span></div>\r\n</div>\r\n</div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Paulo Alexandre Matias Gadelho</strong><br>2º Responsable Plataforma: <strong>Filipe Serra</strong><br>Responsable de Frutas y Verduras: <strong>Rogerio Santos</strong></p>",
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "51",
+  "name": "ALGOZ-PORTUGAL",
+  "zone": {
+   "id": 2,
+   "name": "Portugal"
+  },
+  "latitude": "37.158514",
+  "longitude": "-8.296366",
+  "address": "<p>Quinta Amoreira - Lote nº 1 8365-901 - Algoz Faro - Portugal</p>",
+  "schedules": "$5b",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario -->\r\n<div class=\"flex justify-between items-start py-0 row-registry\"><span class=\"col-title text-left w-1/2\">De lunes a viernes</span> <span class=\"col-value text-left w-1/2\"><strong>8:00 a 12:00 h y de 14:00 a 17:00 h.</strong></span></div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-0 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>289 096 076</strong></span></div>\r\n<!-- Fila Fax --></div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Michael Silva Martins</strong><br>2º Responsable Plataforma: <strong>Claudio Miguel Correira Paiva</strong><br>Responsable de Frutas y Verduras: <strong>Ricardo Paiva Barbara</strong><br>Responsable de Congelado: <strong>Norberto Braz Pires</strong></p>",
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "52",
+  "name": "SINTRA (LISBOA) - PORTUGAL",
+  "zone": {
+   "id": 2,
+   "name": "Portugal"
+  },
+  "latitude": "38.785408",
+  "longitude": "-9.35549",
+  "address": "<p>Rua República da Coreia, 34, 2714-526, Mem Martins, Sintra, Lisboa, Portugal</p>",
+  "schedules": "$5c",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Lunes a viernes:</span> <span class=\"col-value text-left w-1/2\"><strong>05:00h - 23:00h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfonos -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>+351 211 331 543</strong></span></div>\r\n</div>\r\n</div>",
+  "responsible_person": "<p>Responsable Plataforma: <strong>Victor Silva</strong><br>2º Responsable Plataforma: <strong>Carla Torga</strong><br>Responsable de Frutas y Verduras: <strong>Paulo Carvalho</strong></p>",
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "7",
+  "name": "PUERTO REAL",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "36.473886",
+  "longitude": "-6.173571",
+  "address": "<p>PG TRES CAMINOS, MANZANA 2, AV MOJARRA 42 11510 - PUERTO REAL Cádiz</p>",
+  "schedules": "$5d",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario General -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Mañanas:</span> <span class=\"col-value text-left w-1/2\"><strong>07:00h a 15:00h</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Tardes:</span> <span class=\"col-value text-left w-1/2\"><strong>16:00h a 19:00h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono Principal -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>956 80 22 11</strong></span></div>\r\n<!-- Fila Fax --></div>",
+  "responsible_person": "$5e",
+  "sanitary_registries": [
+   {
+    "id": 17,
+    "title": "Reg sanitario Puerto Real polivalente 07-04-14",
+    "document_code": "r8mXwVYff3vPEfEnR3lxLNHry2PJcE8KmGqVTEFzNqsEr7ziHr"
+   }
+  ]
+ },
+ {
+  "location_id": "9",
+  "name": "DOS HERMANAS",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": "37.287961",
+  "longitude": "-5.996041",
+  "address": "<p>PG LA ISLA CL TORRE DE LOS HERBEROS PARCELA 105 41700 - DOS HERMANAS Sevilla</p>",
+  "schedules": "$5f",
+  "schedules_pt": "<div class=\"w-full\"><!-- Fila Horario Seco -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Seco</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>06:00h a 15:00h</strong></span></div>\r\n</div>\r\n<!-- Fila Horario Fresco -->\r\n<div class=\"flex flex-col border-b border-gray-300 py-0 row-registry\">\r\n<div class=\"flex justify-between items-start py-1\"><span class=\"col-title text-left w-full\"><strong>Fresco</strong></span></div>\r\n<div class=\"flex justify-between items-start border-t border-gray-300 pt-1\"><span class=\"col-title text-left w-1/2\">Horario:</span> <span class=\"col-value text-left w-1/2\"><strong>06:00h a 11:00h</strong></span></div>\r\n</div>\r\n</div>",
+  "contact": "<div class=\"w-full\"><!-- Fila Teléfono -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono:</span> <span class=\"col-value text-left w-1/2\"><strong>954 93 08 08</strong></span></div>\r\n<!-- Fila Fax --><!-- Fila Teléfono Perecederos -->\r\n<div class=\"flex justify-between items-start py-1 row-registry\"><span class=\"col-title text-left w-1/2\">Teléfono perecederos:</span> <span class=\"col-value text-left w-1/2\"><strong>954 93 00 74</strong></span></div>\r\n<!-- Fila Fax Perecederos --></div>",
+  "responsible_person": "<div class=\"w-full\"><!-- Fila Responsable --></div>\r\n<p>Responsable Plataforma: <strong><span style=\"font-size: 11.0pt; font-family: 'Aptos',sans-serif; mso-fareast-font-family: Aptos; mso-fareast-theme-font: minor-latin; mso-bidi-font-family: Aptos; mso-ligatures: standardcontextual; mso-ansi-language: ES; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Antonio Rodríguez de la Borbolla</span></strong><br>2º Responsable Plataforma: <span class=\"col-value text-left w-1/2\"><strong>Juan Sánchez</strong></span><br>Responsable de Frutas y Verduras: <span class=\"col-value text-left w-1/2\"><strong>Roberto Sanguino Núñez</strong></span><br>Responsable de Carnes: <span class=\"col-title text-left w-1/2\"><strong>Enrique Lara</strong></span><br>Responsable de Congelado: <strong>Jorge Rivero</strong></p>",
+  "sanitary_registries": [
+   {
+    "id": 7,
+    "title": "Registro sanitario Dos Hermanas polivalente 24-11",
+    "document_code": "zzPUNC5WMw0ktDC9DaMQRYnAxQmmuIImW63GPH8uHx7KE2adOD"
+   }
+  ]
+ },
+ {
+  "location_id": "EMD",
+  "name": "FRIOVALDI VALDILECHA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": null,
+  "longitude": null,
+  "address": null,
+  "schedules": null,
+  "schedules_pt": null,
+  "contact": null,
+  "responsible_person": null,
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "EXT",
+  "name": "SDF CONGELADOS SEVILLA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": null,
+  "longitude": null,
+  "address": null,
+  "schedules": null,
+  "schedules_pt": null,
+  "contact": null,
+  "responsible_person": null,
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "RF2",
+  "name": "SDF ASTURIAS",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": null,
+  "longitude": null,
+  "address": null,
+  "schedules": null,
+  "schedules_pt": null,
+  "contact": null,
+  "responsible_person": null,
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "RF3",
+  "name": "SDF TORREJON DE ARDOZ",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": null,
+  "longitude": null,
+  "address": null,
+  "schedules": null,
+  "schedules_pt": null,
+  "contact": null,
+  "responsible_person": null,
+  "sanitary_registries": []
+ },
+ {
+  "location_id": "RFG",
+  "name": "SDF SEVILLA",
+  "zone": {
+   "id": 1,
+   "name": "España"
+  },
+  "latitude": null,
+  "longitude": null,
+  "address": null,
+  "schedules": null,
+  "schedules_pt": null,
+  "contact": null,
+  "responsible_person": null,
+  "sanitary_registries": []
+ }
+]

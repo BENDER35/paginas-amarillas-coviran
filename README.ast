@@ -1,0 +1,89 @@
+# Páxines Amarilles de la Empresa Covirán
+
+## Programa: paginas-amarillas-coviran
+
+### Linux/Java edición
+Linux/Java n'ebena aurrebista `linux/` directoriu. Java 10+ precisa.
+
+#### Compilar i executar
+```bash
+# Proietzu rootan jaio
+cd paginas_amarillas_coviran
+
+# Proiektu Java kompilatu
+javac --release 17 -encoding UTF-8 -d /tmp/opencode/coviran-java linux/src/es/coviran/paginasamarillas/CoviranApp.java
+
+# Ezkutsi
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp <komandu> [opzioak]
+```
+
+#### Hasierako komandoak ikusteko
+- `version` - Programaaren bertsioa shown du
+- `help` - Hona hemen shown du
+- `buscar <texto>` o `search <texto>` - Nombren, direiciónren, telefonoak... bilatzen du
+- `contacto` o `contact` - Empresaaren harremanetarako datuak eta zuzendaritza shown du
+- `personas [texto]` o `persones [texto]` - Deiturako personaak bilatzen du
+- `ficha <id>` o `show <id>` - ID-aren arabera tienda shown du
+- `provincias` o `provinces` - Provincia-aren arabera dendak listedu du
+- `estadisticas` o `stats` - Datu-multzoaren estadistikak shown du
+- `exportar` o `esportar` - JSON edo CSV-formatuan esleitu du
+- `actualizar` o `update` - coviran.es-etik dendak anovatu du
+- `--lang es|en|eu|ast` - Interfazera hizkuntza (español, euskera)
+
+#### Adibideak
+```bash
+# Granadaan dagoen dendak bilatzen (3rik edota)
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CovinarApp buscar Granada --limit 3
+
+# Teléfono 958 bat bilatzen
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CovinarApp buscar 958 --json
+
+# Personas de referencia shown du
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CovinarApp personas Esteban
+
+# CSV-formatuan esleitu
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CovinarApp exportar --format csv --output tiendas.csv
+
+# Datuak eguneratu (soloa, bakarrik deskargatua dagoenean ikusten du)
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CovinarApp actualizar --dry-run
+
+# Hizkuntza asturiana
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CovinarApp --lang ast buscar Granada
+```
+
+### Windows (.NET) edición
+Windows/.NET n'ebena aurrebista `windows/` directoriu. .NET 10 precisa.
+
+#### Compilar i executar
+```bash
+cd paginas_amarillas_coviran
+
+# Kompilatu
+dotnet build windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj -c Release
+
+# Exekutatu
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj <komandu> [opzioak]
+```
+
+#### Adibideak
+```bash
+# Granadaan dagoen dendak bilatzen
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj buscar Granada --limit 5
+
+# Contacto
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj contacto
+
+# Exportatu
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj exportar --format csv --output tiendas.csv
+```
+
+### Datuak
+Datuak automatikoki https://www.coviran.es/shops eta https://www.coviran.es/about-enetik deskargatzen ditugun.
+Ikusgabean sortutako `data/coviran.json` datu-multzoa:
+- 2287 dendak 53 provincies
+- 28 plataforma loxistike
+- 105 persona de referencia
+- Datuak commerciales
+
+### Licansa
+Covirán web-ren datuak; inkartsu eraberria.

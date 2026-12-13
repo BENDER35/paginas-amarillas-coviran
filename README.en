@@ -1,0 +1,89 @@
+# Covirán Yellow Pages
+
+## Program: paginas-amarillas-coviran
+
+### Linux/Java Version
+The Linux/Java version is located in the `linux/` directory. Requires Java 10+.
+
+#### Building and running
+```bash
+# From the project root
+cd paginas_amarillas_coviran
+
+# Compile the Java project
+javac --release 17 -encoding UTF-8 -d /tmp/opencode/coviran-java linux/src/es/coviran/paginasamarillas/CoviranApp.java
+
+# Run
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp <command> [options]
+```
+
+#### Available commands
+- `version` - Shows the program version
+- `help` - Shows this help
+- `search <text>` or `buscar <texto>` - Search stores by name, address, phone, etc.
+- `contact` - Shows company contact data and reference people
+- `people [text]` or `personas [texto]` - Search reference people
+- `show <id>` or `ficha <id>` - Show a store details by ID
+- `provinces` or `provincias` - List stores per province
+- `stats` or `estadisticas` - Show dataset statistics
+- `export` or `exportar` - Export data to JSON or CSV
+- `update` or `actualizar` - Update data from coviran.es
+- `--lang es|en|eu|ast` - Interface language (Spanish, English, Basque, Asturian)
+
+#### Examples
+```bash
+# Search stores in Madrid (showing 3)
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp buscar madrid --limit 3
+
+# Search by phone 958
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp buscar 958 --json
+
+# Show reference people
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp personas Esteban
+
+# Export to CSV
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp exportar --format csv --output tiendas.csv
+
+# Update data (dry-run, just shows what would be downloaded)
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp actualizar --dry-run
+
+# With Basque language
+java -cp /tmp/opencode/coviran-java es.coviran.paginasamarillas.CoviranApp --lang eu bilatu Granada
+```
+
+### Windows (.NET) Version
+The Windows/.NET version is located in the `windows/` directory. Requires .NET 10.
+
+#### Building and running
+```bash
+cd paginas_amarillas_coviran
+
+# Build
+dotnet build windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj -c Release
+
+# Run
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj <command> [options]
+```
+
+#### Examples
+```bash
+# Search stores in Madrid
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj buscar madrid --limit 5
+
+# Contact
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj contacto
+
+# Export
+dotnet run --project windows/src/PaginasAmarillasCoviran/PaginasAmarillasCoviran.csproj exportar --format csv --output tiendas.csv
+```
+
+### Data
+Data is automatically downloaded from https://www.coviran.es/shops and https://www.coviran.es/about.
+The generated dataset is saved in `data/coviran.json` with:
+- 2287 stores in 53 provinces
+- 28 logistics platforms
+- 105 reference people
+- Corporate contact data
+
+### License
+Public data from the Covirán website; informative use.
